@@ -1,0 +1,1 @@
+SELECT sentiment, COUNT(*) FROM customer_feedback GROUP BY sentiment;
